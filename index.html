@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collage Gift Shop – York, PA</title>
+  <style>
+    :root {
+      --primary: #e8b4b8;
+      --dark: #4a4e69;
+      --light: #f5f5f5;
+      --accent: #9a8c98;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background-color: var(--primary);
+      padding: 1rem 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin: 0.25rem 0 0;
+      font-weight: 300;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: var(--primary);
+      font-size: 1.6rem;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 1rem auto;
+      font-size: 1.1rem;
+    }
+
+    .about, .hours {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .about-text, .hours-info {
+      flex: 1;
+      min-width: 300px;
+    }
+    .about-text p {
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+
+    .hours-item {
+      margin-bottom: 0.75rem;
+    }
+    .hours-item strong {
+      display: inline-block;
+      width: 7rem;
+    }
+
+    .categories {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    .category {
+      background: white;
+      border-radius: 8px;
+      padding: 1.25rem 1rem;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      flex: 1;
+      min-width: 200px;
+      max-width: 250px;
+    }
+    .category h3 {
+      margin-bottom: 0.5rem;
+      color: var(--dark);
+    }
+    .category p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .location {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+    .location-info {
+      flex: 1;
+      min-width: 300px;
+    }
+    .location-info p {
+      margin-bottom: 0.5rem;
+    }
+    .location-map {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .reviews {
+      background-color: #f9f9f9;
+      padding: 2rem 1rem;
+      border-radius: 8px;
+    }
+    .review-item {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .review-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .review-item p {
+      margin-top: 0.5rem;
+      font-style: italic;
+      color: #555;
+    }
+
+    footer {
+      background-color: var(--dark);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    footer p {
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 700px) {
+      .about, .hours, .location {
+        flex-direction: column;
+      }
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Collage Gift Shop</h1>
+    <p>Unique gifts & local treasures in York, PA</p>
+  </header>
+
+  <div class="container">
+
+    <section class="hero">
+      <h2>Welcome to Collage</h2>
+      <p>
+        Collage Gift Shop is a charming boutique in downtown York, PA, offering a carefully curated mix 
+        of home décor, gifts, ladies' accessories, greeting cards, specialty foods, and locally made items. 
+        It’s a favorite stop for unique, thoughtful gifts that you won’t find in big‑box stores.
+      </p>
+    </section>
+
+    <section class="about">
+      <div class="about-text">
+        <h2>About the Shop</h2>
+        <p>
+          Collage is a small, locally owned gift shop located at 932 S George Street, 
+          inside The Colonial Shopping Center on the 2nd floor. The shop is known for its 
+          friendly owner and staff, who are happy to help you find just the right gift.
+        </p>
+        <p>
+          Many of the products come from local artists and include York‑branded items, making 
+          it a great place to pick up souvenirs or gifts for someone who loves York County.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What We Offer</h2>
+      <div class="categories">
+        <div class="category">
+          <h3>Home Décor</h3>
+          <p>Unique candles, frames, and pieces to brighten any room.</p>
+        </div>
+        <div class="category">
+          <h3>Jewelry & Accessories</h3>
+          <p>Hand‑picked earrings, necklaces, bracelets, and more.</p>
+        </div>
+        <div class="category">
+          <h3>Ladies’ Clothing & Hats</h3>
+          <p>Fun tops, hats, and small wardrobe pieces with personality.</p>
+        </div>
+        <div class="category">
+          <h3>Local & York‑Branded Items</h3>
+          <p>Gifts that celebrate York, PA, and its local makers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hours">
+      <div class="about-text">
+        <h2>Hours & Location</h2>
+        <p>
+          Plan your visit to Collage Gift Shop at its downtown York location.
+        </p>
+      </div>
+      <div class="hours-info">
+        <div class="hours-item"><strong>Mon–Fri:</strong> 10:00 AM – 5:00 PM</div>
+        <div class="hours-item"><strong>Saturday:</strong> 10:00 AM – 4:00 PM</div>
+        <div class="hours-item"><strong>Sunday:</strong> 10:00 AM – 2:00 PM</div>
+        <p><strong>Address:</strong> 932 S George St, Floor 2, The Colonial Shopping Center, York, PA 17403</p>
+        <p><strong>Phone:</strong> <a href="tel:+17178540028">(717) 854‑0028</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What Customers Say</h2>
+      <div class="reviews">
+        <div class="review-item">
+          <p>
+            “Great place to purchase unique gifts or items for yourself. They have clothing and hats, 
+            as well as unique items and some York‑branded items.”
+            <span style="font-weight: bold; color: #333;"> – Ann Kemper</span>
+          </p>
+        </div>
+        <div class="review-item">
+          <p>
+            “This shop is local, beautiful and well thought out. The shop owner was very nice and 
+            willing to help if we had questions. The best part was the local artists that are represented!”
+            <span style="font-weight: bold; color: #333;"> – Devon Carney</span>
+          </p>
+        </div>
+        <div class="review-item">
+          <p>
+            “Great service, overpriced merchandise, but still worth a visit for something special.”
+            <span style="font-weight: bold; color: #333;"> – Anonymous reviewer</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Collage Gift Shop – 932 S George St, York, PA 17403</p>
+    <p>Phone: <a href="tel:+17178540028">(717) 854‑0028</a></p>
+    <p>© <span id="year">2026</span> Collage Gift Shop. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
